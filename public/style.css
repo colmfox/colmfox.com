@@ -702,8 +702,8 @@ main.dspage>.section>div>:last-child,main.dspage>.section>div>:last-child>:last-
 }
 
 /* ---------- home: new-work feature (added 10 Dec 2026, Beyond Demographics) ---------- */
-.home>.section.home-new{padding:0 0 1.6rem;border-top:0}
-.home-new .feat{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:1.8rem;align-items:center}
+.home>.section.home-new{padding:1.6rem 0;border-top:1px solid var(--rule)}
+.home-new .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,17rem);gap:2rem;align-items:center}
 .home-new .feat img{width:100%;height:auto}
 .home-new .kick{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 .3rem}
 .home-new h3{font-size:1.35rem;font-weight:500;line-height:1.25;margin:0 0 .35rem}
@@ -712,4 +712,4 @@ main.dspage>.section>div>:last-child,main.dspage>.section>div>:last-child>:last-
 .home-new p{margin:0 0 .5rem;font-size:.98rem}
 .home-new .meta{color:var(--muted)}
 .home-new .go a{margin-right:1.1rem}
-@media (max-width:640px){.home-new .feat{grid-template-columns:1fr;gap:1rem}.home-new .feat-img{order:2;max-width:24rem}}
+@media (max-width:640px){.home-new .feat{grid-template-columns:1fr;gap:1rem}.home-new .feat-img{max-width:24rem}}
